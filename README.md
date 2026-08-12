@@ -5,7 +5,7 @@ Full-stack developer from Israel. I like building complete products end-to-end �
 ## Featured projects
 
 **[Lev Hatahbiv](https://github.com/nivsasi1/lev-hatahbiv)** · [live site](https://lev-hatahbiv.nivsasi.workers.dev)
-Production e-commerce site for a family art-supplies shop (est. 1985). Hebrew/RTL static Preact storefront with ~2,450 products, Cloudflare Workers + D1 checkout with real card payments, and a full manager dashboard. Hand-written CSS design system, no UI framework.
+Production e-commerce site for a family art-supplies shop. Hebrew/RTL static Preact storefront with ~2,450 products, Cloudflare Workers + D1 checkout with real card payments, and a full manager dashboard. Hand-written CSS design system, no UI framework.
 
 **[FreeWhisper](https://github.com/nivsasi1/FreeWhisper)**
 Local voice dictation for Windows — push-to-talk, GPU Whisper transcription (Hebrew & English), and a local Ollama LLM that cleans up fillers and applies spoken corrections. 100% offline, pastes anywhere.
